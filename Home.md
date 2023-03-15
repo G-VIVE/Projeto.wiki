@@ -16,3 +16,9 @@ Welcome to the Projeto wiki!
 
 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto:
 -> Habitantes de grandes centros, ou qualquer pessoa interessada em adquirir ou alugar uma propriedade.
+
+5. Identifique os principais critérios de qualidade para o produto:
+-> O software/aplicativo deve encontrar os imóveis mais parecidos e ignorar ofertas que não façam sentido para o consumidor.
+
+6. Avalie os riscos (relacionados à não entrega, falhas e de desenvolvimento):
+-> O principal risco no funcionamento do software seria o recebimento de um modelo como entrada e o retorno de uma oferta não relacionada, levando os clientes a situação atual em que a busca por um imóvel é demorada e custosa.
